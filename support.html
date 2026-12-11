@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpreadPhotos サポート / Support</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header class="site"><img src="icon.png" alt=""><a href="./">SpreadPhotos</a></header>
+<nav class="lang"><a href="#ja">日本語</a><a href="#en">English</a></nav>
+<section lang="ja" id="ja">
+<h1>サポート</h1>
+<p class="meta">SpreadPhotos は、自分の WebDAV ストレージに置いた写真と動画を iPhone で見るアプリです。</p>
+
+<div class="card">
+<p><strong>お問い合わせ・不具合の報告:</strong>
+<a href="https://github.com/segmen-pixel/spreadphotos/issues">GitHub の Issues</a> に書いてください（日本語でも英語でもかまいません）。
+iPhone の機種、サーバーの種類（pCloud、NAS の名前など）、起きたことを書いてもらえると助かります。パスワード、アドレス、ファイル名は書かないでください。</p>
+</div>
+
+<h2>はじめかた</h2>
+<p><strong>まず試す:</strong> 最初の画面の「見本の写真で試す」を押すと、サーバーを登録しなくても、アプリが用意する見本の写真で一通り試せます。</p>
+<p><strong>pCloud</strong></p>
+<ol>
+<li>「サーバー」で、アカウントを作った地域（米国か EU）を選びます。</li>
+<li>pCloud のメールアドレスとパスワードを入れて、「接続して写真のフォルダを選ぶ」を押します。</li>
+<li>写真を置いているフォルダを選びます。その下にある写真と動画を、全部まとめて出します。</li>
+</ol>
+<p>pCloud は、2 段階認証を有効にしていると WebDAV でつなげません（pCloud の決まりです）。</p>
+<p><strong>NAS など、そのほかの WebDAV サーバー</strong></p>
+<ol>
+<li>「サーバー」で「その他の WebDAV」を選び、WebDAV のアドレス（https:// で始まるもの）を入れます。同じネットワークの中のサーバーなら、http:// でもつなげます。</li>
+<li>ユーザー名とパスワードを入れて、フォルダを選びます。</li>
+</ol>
+
+<h2>うまくいかないとき</h2>
+<table>
+<tr><th>出る文・起きること</th><th>確かめること</th></tr>
+<tr><td>認証に失敗しました</td><td>ユーザー名とパスワード。pCloud は、地域（米国 / EU）が合っているか、2 段階認証が切れているか</td></tr>
+<tr><td>サーバーにつながりません</td><td>回線。NAS なら、同じネットワークにいるか、iPhone の「設定 &gt; プライバシーとセキュリティ &gt; ローカルネットワーク」で SpreadPhotos がオンか</td></tr>
+<tr><td>写真が撮影日の順に並ばない</td><td>撮影日は写真の中にあり、読むまで分かりません。設定の「Wi‑Fi のときに先に集める」を入にすると、全部の写真の撮影日を先に集めます</td></tr>
+<tr><td>マップに写真が出ない</td><td>場所は、写真に書き込まれている GPS の記録から読みます。「Wi‑Fi のときに先に集める」を入にして、集まるのを待ってください。場所の記録が無い写真は出ません</td></tr>
+<tr><td>「流せる写真がまだありません」</td><td>見栄えの採点は、小さな画像が出た写真から順に、アプリを開いているあいだに進みます。少し待ってください</td></tr>
+<tr><td>上げたばかりの写真が出ない</td><td>ライブラリの更新ボタン、または設定の「いま取り込み直す」を押します</td></tr>
+</table>
+
+<h2>よくある質問</h2>
+<p><strong>写真を消したり、上げたりできますか。</strong><br>
+できません。見るだけのアプリで、サーバーの写真には手を加えません。</p>
+<p><strong>モバイル通信を使いすぎませんか。</strong><br>
+一覧の小さな画像は、写真の先頭（128KB）だけを取って作ります。元の写真や動画をモバイル通信で取るかどうかは、最初にたずね、設定の「モバイル通信」でいつでも変えられます。</p>
+<p><strong>見栄えの点数やシーンは、どこで付けていますか。</strong><br>
+iPhone の中です。写真を外へ送ることはありません。</p>
+<p><strong>対応している形式は。</strong><br>
+写真は JPEG、HEIC、PNG、GIF、WebP、TIFF、BMP、DNG、AVIF。動画は MOV、MP4、M4V です。</p>
+<p><strong>iPhone Duo では何が変わりますか。</strong><br>
+開くと、一覧が広くなります。いい写真を流す画面では、縦の写真は 2 枚を見開きで並べ、横の写真は 1 枚を広く出します。</p>
+</section>
+
+<section lang="en" id="en">
+<h1>Support</h1>
+<p class="meta">SpreadPhotos shows the photos and videos you keep on your own WebDAV storage on your iPhone.</p>
+
+<div class="card">
+<p><strong>Questions and bug reports:</strong>
+please write to <a href="https://github.com/segmen-pixel/spreadphotos/issues">GitHub Issues</a> (English or Japanese).
+It helps if you mention your iPhone model, the kind of server (pCloud, the name of your NAS, and so on) and what happened. Please do not include passwords, addresses or file names.</p>
+</div>
+
+<h2>Getting started</h2>
+<p><strong>Try it first:</strong> tap “Try with Sample Photos” on the first screen to try everything with sample photos the app creates, without adding a server.</p>
+<p><strong>pCloud</strong></p>
+<ol>
+<li>Under “Server”, choose the region where your account was created (US or EU).</li>
+<li>Enter your pCloud email address and password, then tap “Connect and Choose a Photo Folder”.</li>
+<li>Choose the folder that holds your photos. All photos and videos under it are shown together.</li>
+</ol>
+<p>pCloud does not accept WebDAV connections while two-factor authentication is turned on (this is pCloud&#39;s rule).</p>
+<p><strong>A NAS or another WebDAV server</strong></p>
+<ol>
+<li>Under “Server”, choose “Other WebDAV” and enter the WebDAV address (starting with https://). A server on the same network can also be reached with http://.</li>
+<li>Enter the user name and password, then choose a folder.</li>
+</ol>
+
+<h2>Troubleshooting</h2>
+<table>
+<tr><th>Message or symptom</th><th>What to check</th></tr>
+<tr><td>Sign-in failed</td><td>Your user name and password. For pCloud, that the region (US / EU) is right and two-factor authentication is off</td></tr>
+<tr><td>Can’t reach the server</td><td>Your connection. For a NAS, that you are on the same network and that SpreadPhotos is turned on under Settings &gt; Privacy &amp; Security &gt; Local Network on the iPhone</td></tr>
+<tr><td>Photos are not in capture-date order</td><td>The capture date is stored inside each photo and is not known until it is read. Turn on “Collect Ahead on Wi‑Fi” in Settings to collect the dates of all photos</td></tr>
+<tr><td>No photos on the map</td><td>Locations are read from the GPS data stored in each photo. Turn on “Collect Ahead on Wi‑Fi” and wait for it to collect them. Photos without location data are not shown</td></tr>
+<tr><td>“No Photos to Play Yet”</td><td>Photos are scored in turn, once their thumbnails have appeared, while the app is open. Please wait a little</td></tr>
+<tr><td>Photos you just uploaded are missing</td><td>Tap the refresh button in the library, or “Scan Again Now” in Settings</td></tr>
+</table>
+
+<h2>FAQ</h2>
+<p><strong>Can I delete or upload photos?</strong><br>
+No. The app only views photos and never modifies anything on your server.</p>
+<p><strong>Will it use a lot of cellular data?</strong><br>
+Thumbnails are made from only the first 128 KB of each photo. Whether to download originals and videos over cellular data is asked the first time, and you can change it at any time under “Cellular Data” in Settings.</p>
+<p><strong>Where are scores and scenes produced?</strong><br>
+On your iPhone. Photos are never sent anywhere for analysis.</p>
+<p><strong>Which formats are supported?</strong><br>
+Photos: JPEG, HEIC, PNG, GIF, WebP, TIFF, BMP, DNG and AVIF. Videos: MOV, MP4 and M4V.</p>
+<p><strong>What is different on an iPhone Duo?</strong><br>
+When it is open, the library gets wider. The slideshow shows portrait photos two at a time, side by side, and landscape photos one at a time across the whole screen.</p>
+</section>
+
+<footer><a href="./">SpreadPhotos</a><a href="support.html">サポート / Support</a><a href="privacy.html">プライバシーポリシー / Privacy Policy</a></footer>
+</main>
+</body>
+</html>
