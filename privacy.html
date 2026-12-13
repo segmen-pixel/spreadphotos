@@ -21,8 +21,8 @@
 </div>
 
 <h2>1. 本アプリが通信する相手</h2>
-<p><strong>利用者が自分で登録した WebDAV サーバー:</strong> 写真と動画の一覧と中身を読むために、ユーザー名とパスワードを付けてつなぎます。サーバーの写真を変えたり上げたりはしません。サーバーからファイルが消えるのは、利用者が一覧で選んで消したときと、「重複を整理する」で消したときだけです。開発者のサーバーは経由しません。設定で「Wi‑Fi のときに先に集める」を入にしているときなどは、アプリを閉じているあいだも、充電中にこのサーバーへつないで続きを進めることがあります。</p>
-<p><strong>Apple のマップ:</strong>「マップ」の画面は、iPhone に備わっている Apple のマップで地図を描きます。このとき、表示している地図の範囲が Apple に送られます（Apple のプライバシーポリシーに従って扱われます）。写真そのものや、写真の一覧は送りません。また、設定で「写真の上に場所の名前を出す」を入にしたときだけ、流している写真の撮影場所の座標 (1 km ほどに丸めたもの) を Apple に送って、場所の名前を調べます。調べた名前は端末の中に覚えておき、同じあたりの写真では送り直しません。</p>
+<p><strong>利用者が自分で登録した WebDAV サーバー:</strong> 写真と動画の一覧と中身を読むために、ユーザー名とパスワードを付けてつなぎます。サーバーにある写真を書き換えることはありません。利用者が「写真を上げる」で選んだ写真と動画だけを、このサーバーへ送ります（選ぶ画面は iPhone のもので、選ばなかった写真をアプリが読むことはありません）。「フォルダを作る」で、フォルダを作れます。サーバーからファイルが消えるのは、利用者が一覧で選んで消したときと、「重複を整理する」で消したときだけです。開発者のサーバーは経由しません。設定で「Wi‑Fi のときに先に集める」を入にしているときなどは、アプリを閉じているあいだも、充電中にこのサーバーへつないで続きを進めることがあります。</p>
+<p><strong>Apple のマップ:</strong>「マップ」の画面と、写真の詳細の地図は、iPhone に備わっている Apple のマップで地図を描きます。このとき、表示している地図の範囲が Apple に送られます（Apple のプライバシーポリシーに従って扱われます）。写真そのものや、写真の一覧は送りません。また、設定で「写真の上に場所の名前を出す」を入にしたときだけ、流している写真の撮影場所の座標 (1 km ほどに丸めたもの) を Apple に送って、場所の名前を調べます。調べた名前は端末の中に覚えておき、同じあたりの写真では送り直しません。</p>
 <p>見本の写真で試しているあいだは、サーバーとは通信しません。</p>
 
 <h2>2. 端末の中に保存する情報</h2>
@@ -71,8 +71,8 @@ Nothing is sent to the developer (the developer operates no server). The app use
 </div>
 
 <h2>1. What the app connects to</h2>
-<p><strong>The WebDAV server you add yourself:</strong> the app connects with your user name and password to read the list and the contents of your photos and videos. It never changes or uploads anything on the server. A file is deleted from the server only when you select and delete it yourself, in a grid or in Clean Up Duplicates. Nothing passes through a server run by the developer. While the app is closed and the iPhone is charging, the app may connect to this server to continue its work (for example, when “Collect Ahead on Wi‑Fi” is on).</p>
-<p><strong>Apple Maps:</strong> the Map screen draws its map with Apple Maps, which is built into the iPhone. The area of the map you are viewing is sent to Apple for this purpose and is handled under Apple&#39;s privacy policy. Your photos and the list of your photos are not sent. In addition, only when you turn on “Show Place Name on Photos” in Settings, the capture location of the photo being shown (rounded to about 1 km) is sent to Apple to look up the name of the place. The names are remembered on your device, and nearby photos do not send the location again.</p>
+<p><strong>The WebDAV server you add yourself:</strong> the app connects with your user name and password to read the list and the contents of your photos and videos. It never changes the photos on the server. Only the photos and videos you choose with Upload Photos are sent to this server (the picker is the iPhone’s own, and the app cannot read photos you did not choose). New Folder creates a folder there. A file is deleted from the server only when you select and delete it yourself, in a grid or in Clean Up Duplicates. Nothing passes through a server run by the developer. While the app is closed and the iPhone is charging, the app may connect to this server to continue its work (for example, when “Collect Ahead on Wi‑Fi” is on).</p>
+<p><strong>Apple Maps:</strong> the Map screen and the map in a photo&#39;s details are drawn with Apple Maps, which is built into the iPhone. The area of the map you are viewing is sent to Apple for this purpose and is handled under Apple&#39;s privacy policy. Your photos and the list of your photos are not sent. In addition, only when you turn on “Show Place Name on Photos” in Settings, the capture location of the photo being shown (rounded to about 1 km) is sent to Apple to look up the name of the place. The names are remembered on your device, and nearby photos do not send the location again.</p>
 <p>While you are trying the app with sample photos, it does not connect to any server.</p>
 
 <h2>2. Information stored on your device</h2>
