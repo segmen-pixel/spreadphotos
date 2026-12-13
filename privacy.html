@@ -21,8 +21,8 @@
 </div>
 
 <h2>1. 本アプリが通信する相手</h2>
-<p><strong>利用者が自分で登録した WebDAV サーバー:</strong> 写真と動画の一覧と中身を読むために、ユーザー名とパスワードを付けてつなぎます。サーバーの写真を変えたり上げたりはしません。サーバーからファイルが消えるのは、利用者が一覧で選んで消したときと、「重複を整理する」で消したときだけです。開発者のサーバーは経由しません。</p>
-<p><strong>Apple のマップ:</strong>「マップ」の画面は、iPhone に備わっている Apple のマップで地図を描きます。このとき、表示している地図の範囲が Apple に送られます（Apple のプライバシーポリシーに従って扱われます）。写真そのものや、写真の一覧は送りません。</p>
+<p><strong>利用者が自分で登録した WebDAV サーバー:</strong> 写真と動画の一覧と中身を読むために、ユーザー名とパスワードを付けてつなぎます。サーバーの写真を変えたり上げたりはしません。サーバーからファイルが消えるのは、利用者が一覧で選んで消したときと、「重複を整理する」で消したときだけです。開発者のサーバーは経由しません。設定で「Wi‑Fi のときに先に集める」を入にしているときなどは、アプリを閉じているあいだも、充電中にこのサーバーへつないで続きを進めることがあります。</p>
+<p><strong>Apple のマップ:</strong>「マップ」の画面は、iPhone に備わっている Apple のマップで地図を描きます。このとき、表示している地図の範囲が Apple に送られます（Apple のプライバシーポリシーに従って扱われます）。写真そのものや、写真の一覧は送りません。また、設定で「写真の上に場所の名前を出す」を入にしたときだけ、流している写真の撮影場所の座標 (1 km ほどに丸めたもの) を Apple に送って、場所の名前を調べます。調べた名前は端末の中に覚えておき、同じあたりの写真では送り直しません。</p>
 <p>見本の写真で試しているあいだは、サーバーとは通信しません。</p>
 
 <h2>2. 端末の中に保存する情報</h2>
@@ -30,6 +30,7 @@
 <ul>
 <li>サーバーのアドレス、ユーザー名、選んだフォルダ、アプリの設定</li>
 <li>パスワード。iPhone のキーチェーンに保存し、iCloud キーチェーンでほかの端末へ同期はしません</li>
+<li>「機能のロック」の暗証番号を照合するための値（暗証番号そのものは保存しません）。同じくキーチェーンに保存します</li>
 <li>写真と動画の一覧（ファイル名、大きさ、日時）、写真から読んだ撮影日と撮影場所</li>
 <li>一覧に出す小さな画像と、開いた写真の元データ（次から通信せずに出すため）</li>
 <li>写真の見栄えの点数、写っているものの種類（シーン）、「お気に入り」「出さない」の印</li>
@@ -39,7 +40,8 @@
 
 <h2>3. 使う権限</h2>
 <p><strong>ローカルネットワーク:</strong> 同じネットワークにある WebDAV サーバー（自宅の NAS など）につなぐためだけに使います。</p>
-<p>本アプリは、iPhone の位置情報、写真アプリのライブラリ、カメラ、マイクを使いません。地図に出す場所は、サーバーの写真に書き込まれている撮影場所です。</p>
+<p><strong>写真への追加:</strong> 表示している写真や動画を、共有のシートから iPhone の写真に保存するときだけ使います。追加するだけで、写真アプリのライブラリを読むことはありません。</p>
+<p>本アプリは、iPhone の位置情報、カメラ、マイクを使いません。地図に出す場所は、サーバーの写真に書き込まれている撮影場所です。</p>
 
 <h2>4. 情報の消し方</h2>
 <ul>
@@ -69,8 +71,8 @@ Nothing is sent to the developer (the developer operates no server). The app use
 </div>
 
 <h2>1. What the app connects to</h2>
-<p><strong>The WebDAV server you add yourself:</strong> the app connects with your user name and password to read the list and the contents of your photos and videos. It never changes or uploads anything on the server. A file is deleted from the server only when you select and delete it yourself, in a grid or in Clean Up Duplicates. Nothing passes through a server run by the developer.</p>
-<p><strong>Apple Maps:</strong> the Map screen draws its map with Apple Maps, which is built into the iPhone. The area of the map you are viewing is sent to Apple for this purpose and is handled under Apple&#39;s privacy policy. Your photos and the list of your photos are not sent.</p>
+<p><strong>The WebDAV server you add yourself:</strong> the app connects with your user name and password to read the list and the contents of your photos and videos. It never changes or uploads anything on the server. A file is deleted from the server only when you select and delete it yourself, in a grid or in Clean Up Duplicates. Nothing passes through a server run by the developer. While the app is closed and the iPhone is charging, the app may connect to this server to continue its work (for example, when “Collect Ahead on Wi‑Fi” is on).</p>
+<p><strong>Apple Maps:</strong> the Map screen draws its map with Apple Maps, which is built into the iPhone. The area of the map you are viewing is sent to Apple for this purpose and is handled under Apple&#39;s privacy policy. Your photos and the list of your photos are not sent. In addition, only when you turn on “Show Place Name on Photos” in Settings, the capture location of the photo being shown (rounded to about 1 km) is sent to Apple to look up the name of the place. The names are remembered on your device, and nearby photos do not send the location again.</p>
 <p>While you are trying the app with sample photos, it does not connect to any server.</p>
 
 <h2>2. Information stored on your device</h2>
@@ -78,6 +80,7 @@ Nothing is sent to the developer (the developer operates no server). The app use
 <ul>
 <li>The server address, user name, the folder you chose, and the app&#39;s settings</li>
 <li>Your password. It is kept in the iPhone&#39;s keychain and is not synced to other devices through iCloud Keychain</li>
+<li>A value used to check the Feature Lock passcode (the passcode itself is not stored). It is also kept in the keychain</li>
 <li>The list of your photos and videos (file names, sizes, dates), and the capture date and location read from each photo</li>
 <li>Thumbnails for the library and the originals of photos you have opened, so they can be shown without the network next time</li>
 <li>Each photo&#39;s score, the kinds of things in it (scenes), and your Favorite and Hide marks</li>
@@ -87,7 +90,8 @@ Nothing is sent to the developer (the developer operates no server). The app use
 
 <h2>3. Permissions</h2>
 <p><strong>Local Network:</strong> used only to connect to a WebDAV server on the same network, such as a NAS at home.</p>
-<p>The app does not use your iPhone&#39;s location, the Photos library, the camera or the microphone. The places shown on the map are the capture locations stored inside the photos on your server.</p>
+<p><strong>Add to Photos:</strong> used only when you save the photo or video you are viewing to Photos from the share sheet. The app only adds; it never reads your Photos library.</p>
+<p>The app does not use your iPhone&#39;s location, the camera or the microphone. The places shown on the map are the capture locations stored inside the photos on your server.</p>
 
 <h2>4. Deleting your information</h2>
 <ul>
