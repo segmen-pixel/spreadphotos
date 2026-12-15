@@ -41,8 +41,8 @@
 <tr><th>出る文・起きること</th><th>確かめること</th></tr>
 <tr><td>認証に失敗しました</td><td>ユーザー名とパスワード。pCloud は、地域（米国 / EU）が合っているか、2 段階認証が切れているか</td></tr>
 <tr><td>サーバーにつながりません</td><td>回線。NAS なら、同じネットワークにいるか、端末の「設定 &gt; プライバシーとセキュリティ &gt; ローカルネットワーク」で SpreadPhotos がオンか</td></tr>
-<tr><td>写真が撮影日の順に並ばない</td><td>撮影日は写真の中にあり、読むまで分かりません。設定の「Wi‑Fi のときに先に集める」を入にすると、全部の写真の撮影日を先に集めます</td></tr>
-<tr><td>マップに写真が出ない</td><td>場所は、写真に書き込まれている GPS の記録から読みます。「Wi‑Fi のときに先に集める」を入にして、集まるのを待ってください。場所の記録が無い写真は出ません</td></tr>
+<tr><td>写真が撮影日の順に並ばない</td><td>撮影日は写真の中にあり、読むまで分かりません。設定の「Wi‑Fi のときに先に集める」(既定で入) で、全部の写真の撮影日を先に集め、集め終わると並べ直します。撮影日が入っていない写真はサーバーの更新日の位置に並び、情報の画面に「写真に入っていません」と出ます</td></tr>
+<tr><td>マップに写真が出ない</td><td>場所は、写真に書き込まれている GPS の記録から読みます。「Wi‑Fi のときに先に集める」(既定で入) で集まるのを待ってください。場所の記録が無い写真は出ません</td></tr>
 <tr><td>「流せる写真がまだありません」</td><td>見栄えの採点は、小さな画像が出た写真から順に、アプリを開いているあいだに進みます。少し待ってください</td></tr>
 <tr><td>上げたばかりの写真が出ない</td><td>ライブラリの更新ボタン、または設定の「いま取り込み直す」を押します</td></tr>
 </table>
@@ -94,8 +94,8 @@ It helps if you mention your device model, the kind of server (pCloud, the name 
 <tr><th>Message or symptom</th><th>What to check</th></tr>
 <tr><td>Sign-in failed</td><td>Your user name and password. For pCloud, that the region (US / EU) is right and two-factor authentication is off</td></tr>
 <tr><td>Can’t reach the server</td><td>Your connection. For a NAS, that you are on the same network and that SpreadPhotos is turned on under Settings &gt; Privacy &amp; Security &gt; Local Network on the device</td></tr>
-<tr><td>Photos are not in capture-date order</td><td>The capture date is stored inside each photo and is not known until it is read. Turn on “Collect Ahead on Wi‑Fi” in Settings to collect the dates of all photos</td></tr>
-<tr><td>No photos on the map</td><td>Locations are read from the GPS data stored in each photo. Turn on “Collect Ahead on Wi‑Fi” and wait for it to collect them. Photos without location data are not shown</td></tr>
+<tr><td>Photos are not in capture-date order</td><td>The capture date is stored inside each photo and is not known until it is read. “Collect Ahead on Wi‑Fi” in Settings (on by default) collects the dates of all photos and puts them in order when it finishes. Photos with no capture date are placed by the server’s modified date, and their Info shows “Not in the photo”</td></tr>
+<tr><td>No photos on the map</td><td>Locations are read from the GPS data stored in each photo. Wait for “Collect Ahead on Wi‑Fi” (on by default) to collect them. Photos without location data are not shown</td></tr>
 <tr><td>“No Photos to Play Yet”</td><td>Photos are scored in turn, once their thumbnails have appeared, while the app is open. Please wait a little</td></tr>
 <tr><td>Photos you just uploaded are missing</td><td>Tap the refresh button in the library, or “Scan Again Now” in Settings</td></tr>
 </table>
